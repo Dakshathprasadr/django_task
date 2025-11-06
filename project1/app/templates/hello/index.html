@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greetings</title>
+</head>
+<body>
+    <h1>Greetings</h1>
+    {% if greetings %}
+        <ul>
+        {% for g in greetings %}
+            <li><strong>{{ g.message }}</strong> — {{ g.created_at }}</li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>No greetings yet. Add some in the <a href="/admin/">admin</a>.</p>
+    {% endif %}
+</body>
+</html>
